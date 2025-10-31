@@ -1,0 +1,20 @@
+# Binarios compilados
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# El nombre de tu binario
+msi-control-go
+msi-control
+
+# Archivos de Test
+*.test
+
+# Archivos de perfil y cobertura
+*.out
+
+# Directorios de editores/IDE
+.vscode/
+.idea/
